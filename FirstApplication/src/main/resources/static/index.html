@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reels Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 Reels Dashboard</h1>
+
+    <div class="card">
+        <h2>Create Reel</h2>
+        <input type="text" id="reelsData" placeholder="Enter reel text">
+        <input type="number" id="likes" placeholder="Likes">
+        <button onclick="createPost()">Create</button>
+    </div>
+
+    <div class="card">
+        <h2>All Reels</h2>
+        <button class="secondary" onclick="getPosts()">Refresh</button>
+        <ul id="postsList"></ul>
+    </div>
+
+    <div class="card">
+        <h2>Update Reel</h2>
+        <input type="number" id="updateId" placeholder="Reel ID">
+        <input type="text" id="updateReelsData" placeholder="New reel text">
+        <input type="number" id="updateLikes" placeholder="New likes">
+        <button onclick="updatePost()">Update</button>
+    </div>
+
+    <div class="card danger">
+        <h2>Delete Reel</h2>
+        <input type="number" id="deleteId" placeholder="Reel ID">
+        <button onclick="deletePost()">Delete</button>
+    </div>
+
+    <div class="card user">
+        <h2>User</h2>
+        <div class="btn-row">
+            <button onclick="login()">Login</button>
+            <button onclick="logout()">Logout</button>
+            <button class="secondary" onclick="status()">Status</button>
+        </div>
+        <p id="userStatus"></p>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
